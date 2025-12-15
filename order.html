@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pesan Layanan — Aksara Komunikasi</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css"> 
+
+    <meta name="description" content="Form pemesanan layanan copywriting Aksara Komunikasi. Pilih paket Basic, Standard, atau Premium.">
+</head>
+
+<body class="light-mode-default">
+    <header class="nav-wrap">
+        <nav class="nav container">
+            <div class="brand">
+                <span class="logo">Aksara<span class="dot">.</span></span>
+                <small class="role">Biro Copywriting & Strategi</small>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html#about" class="nav-link-1">Kembali ke Beranda</a></li>
+                <li><a href="index.html#services" class="nav-link-2">Layanan</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="darkToggle" type="button" aria-label="Toggle Dark Mode">
+                    <div class="mode-icon"></div>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="order-form" class="section container" data-animate>
+            <div class="center-card">
+                <div class="order-card card soft-card">
+                    <h2>Konfirmasi Pemesanan</h2>
+                    <p class="lead small" id="package-info">Silakan lengkapi formulir di bawah ini untuk memulai proyek Anda. Paket yang dipilih: **Belum Dipilih**.</p>
+                    
+                    <form class="order-form-grid">
+                        <div class="form-section-title">
+                            <h3>Detail Kontak Anda</h3>
+                        </div>
+
+                        <label for="nama">
+                            Nama Lengkap
+                            <input type="text" id="nama" name="nama" placeholder="Nama Anda" required>
+                        </label>
+                        <label for="email">
+                            Email Bisnis
+                            <input type="email" id="email" name="email" placeholder="Email aktif" required>
+                        </label>
+                        <label for="perusahaan">
+                            Nama Perusahaan/Brand
+                            <input type="text" id="perusahaan" name="perusahaan" placeholder="Nama Brand Anda" required>
+                        </label>
+                        <label for="whatsapp">
+                            Nomor WhatsApp
+                            <input type="tel" id="whatsapp" name="whatsapp" placeholder="+62 8xx xxxx xxxx" required>
+                        </label>
+
+                        <div class="form-section-title full-width">
+                            <h3>Detail Proyek & Paket</h3>
+                        </div>
+                        
+                        <label for="paket">
+                            Pilihan Paket
+                            <select id="paket" name="paket" required>
+                                <option value="" disabled selected>Pilih Paket</option>
+                                <option value="basic">Basic (Rp 300.000)</option>
+                                <option value="standard">Standard (Rp 850.000)</option>
+                                <option value="premium">Premium (Rp 2.500.000)</option>
+                            </select>
+                        </label>
+
+                        <label for="deadline">
+                            Target Deadline
+                            <input type="date" id="deadline" name="deadline">
+                        </label>
+                        
+                        <label for="kebutuhan" class="full-width">
+                            Jelaskan Kebutuhan Anda Secara Singkat
+                            <textarea rows="6" id="kebutuhan" name="kebutuhan" placeholder="Contoh: Kami butuh copy untuk Landing Page produk B2B SaaS, target pasar UMKM, fokus pada masalah efisiensi waktu." required></textarea>
+                        </label>
+                        
+                        <div class="agreement-check full-width">
+                            <input type="checkbox" id="agreement" required>
+                            <label for="agreement">Saya setuju dengan <a href="#">Syarat & Ketentuan</a> layanan Aksara Komunikasi.</label>
+                        </div>
+                        
+
+                        <div class="form-foot full-width">
+                            <button class="btn btn-primary large" type="submit">Kirim Konfirmasi Pesanan</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer container">
+        <small>© <span id="year-order">2025</span> Aksara Komunikasi</small>
+        <small>Didesain untuk hasil, bukan sekadar tampilan.</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
